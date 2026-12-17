@@ -1,0 +1,87 @@
+/* ==========================================================================
+   Design System & Estilos Complementares — Portfólio Leonardo Souza
+   Stack: HTML5 + Tailwind CSS (CDN) + Vanilla JS
+   Nota: Sem animações de opacidade inicial (opacity: 0) para garantir
+   captura estática fiel no Figma (1440px Desktop / 390px Mobile).
+   ========================================================================== */
+
+:root {
+  --bg-primary: #0B0F19;
+  --bg-surface: #111827;
+  --border-subtle: #1F2937;
+  --accent: #3B82F6;
+  --accent-hover: #2563EB;
+  --text-primary: #F9FAFB;
+  --text-secondary: #9CA3AF;
+}
+
+/* Rolagem suave nativa e compensação do header fixo */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Tipografia de títulos */
+h1, h2, h3, h4, .font-heading {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Seleção de texto personalizada */
+::selection {
+  background-color: rgba(59, 130, 246, 0.28);
+  color: #F9FAFB;
+}
+
+/* Grade sutil de fundo para a Hero Section (corporativo-tech) */
+.hero-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(31, 41, 55, 0.35) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(31, 41, 55, 0.35) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse 80% 60% at 50% 25%, #000 35%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 80% 60% at 50% 25%, #000 35%, transparent 100%);
+}
+
+/* Brilho ambiente discreto no topo da Hero */
+.hero-glow {
+  background: radial-gradient(
+    ellipse 60% 45% at 50% 0%,
+    rgba(59, 130, 246, 0.14) 0%,
+    rgba(59, 130, 246, 0.04) 45%,
+    transparent 75%
+  );
+}
+
+/* Padrão pontilhado sutil para as capas placeholder dos projetos */
+.project-cover-dots {
+  background-image: radial-gradient(rgba(156, 163, 175, 0.18) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+
+/* Link ativo na navegação */
+.nav-link-active {
+  color: #F9FAFB !important;
+}
+
+/* Scrollbar discreta no dark mode */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B0F19;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1F2937;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #374151;
+}

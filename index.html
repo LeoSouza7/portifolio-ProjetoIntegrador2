@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Leonardo Souza — Analista de Dados Júnior & Desenvolvedor de Sistemas</title>
+  <meta
+    name="description"
+    content="Portfólio profissional de Leonardo Souza, estudante de Técnico em Desenvolvimento de Sistemas (IFSP) com foco em Análise de Dados Júnior, Business Intelligence e Desenvolvimento Web."
+  />
+
+  <!-- Google Fonts: Plus Jakarta Sans (Títulos) & Inter (Corpo) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              bg: '#0B0F19',
+              surface: '#111827',
+              border: '#1F2937',
+              accent: '#3B82F6',
+              accentHover: '#2563EB',
+              text: '#F9FAFB',
+              muted: '#9CA3AF',
+            },
+          },
+          fontFamily: {
+            heading: ['"Plus Jakarta Sans"', 'sans-serif'],
+            sans: ['"Inter"', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Estilos Complementares -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="bg-brand-bg text-brand-text font-sans antialiased overflow-x-hidden">
+
+  <!-- ========================================================================
+       SEÇÃO 1: HEADER / NAVBAR (Fixo no topo com leve blur)
+       ======================================================================== -->
+  <header
+    id="navbar"
+    class="fixed top-0 inset-x-0 z-50 bg-brand-bg/85 backdrop-blur-md border-b border-brand-border/80"
+  >
+    <div class="max-w-6xl mx-auto px-5 sm:px-6 lg:px-8 h-16 lg:h-20 flex items-center justify-between">
+      <!-- Logo Tipográfica -->
+      <a
+        href="#inicio"
+        class="font-heading text-lg sm:text-xl font-bold tracking-tight text-brand-text hover:text-white transition-colors"
+      >
+        Leonardo Souza<span class="text-brand-accent">.</span>
+      </a>
+
+      <!-- Navegação Desktop -->
+      <nav aria-label="Navegação principal" class="hidden md:flex items-center gap-8">
+        <a
+          href="#sobre"
+          class="nav-link text-sm font-medium text-brand-muted hover:text-brand-text transition-colors"
+        >
+          Sobre
+        </a>
+        <a
+          href="#habilidades"
+          class="nav-link text-sm font-medium text-brand-muted hover:text-brand-text transition-colors"
+        >
+          Habilidades
+        </a>
+        <a
+          href="#projetos"
+          class="nav-link text-sm font-medium text-brand-muted hover:text-brand-text transition-colors"
+        >
+          Projetos
+        </a>
+        <a
+          href="#experiencia"
+          class="nav-link text-sm font-medium text-brand-muted hover:text-brand-text transition-colors"
+        >
+          Experiência
+        </a>
+        <a
+          href="#contato"
+          class="inline-flex items-center justify-center px-4 py-2 text-sm font-semibold text-white bg-brand-accent hover:bg-brand-accentHover rounded-lg transition-colors"
+        >
+          Contato
+        </a>
+      </nav>
+
+      <!-- Botão Menu Hambúrguer (Mobile) -->
+      <button
+        id="mobile-menu-btn"
+        type="button"
+        aria-label="Abrir menu de navegação"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+        class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg border border-brand-border bg-brand-surface text-brand-text hover:border-brand-accent/60 transition-colors"
+      >
+        <!-- Ícone Menu (Lucide) -->
+        <svg id="icon-menu" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="4" x2="20" y1="6" y2="6" />
+          <line x1="4" x2="20" y1="12" y2="12" />
+          <line x1="4" x2="20" y1="18" y2="18" />
+        </svg>
+        <!-- Ícone Fechar (Lucide) -->
+        <svg id="icon-close" class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18" />
+          <path d="m6 6 12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Menu Mobile Expansível -->
+    <nav
+      id="mobile-menu"
+      aria-label="Navegação mobile"
+      class="hidden md:hidden border-t border-brand-border bg-brand-bg/95 backdrop-blur-md"
+    >
+      <div class="max-w-6xl mx-auto px-5 py-4 flex flex-col gap-1">
+        <a
+          href="#sobre"
+          class="mobile-nav-link px-3 py-2.5 rounded-lg text-sm font-medium text-brand-muted hover:text-brand-text hover:bg-brand-surface transition-colors"
+        >
+          Sobre
+        </a>
+        <a
+          href="#habilidades"
+          class="mobile-nav-link px-3 py-2.5 rounded-lg text-sm font-medium text-brand-muted hover:text-brand-text hover:bg-brand-surface transition-colors"
+        >
+          Habilidades
+        </a>
+        <a
+          href="#projetos"
+          class="mobile-nav-link px-3 py-2.5 rounded-lg text-sm font-medium text-brand-muted hover:text-brand-text hover:bg-brand-surface transition-colors"
+        >
+          Projetos
+        </a>
+        <a
+          href="#experiencia"
+          class="mobile-nav-link px-3 py-2.5 rounded-lg text-sm font-medium text-brand-muted hover:text-brand-text hover:bg-brand-surface transition-colors"
+        >
+          Experiência
+        </a>
+        <div class="pt-2 mt-1 border-t border-brand-border">
+          <a
+            href="#contato"
+            class="mobile-nav-link w-full inline-flex items-center justify-center px-4 py-2.5 text-sm font-semibold text-white bg-brand-accent hover:bg-brand-accentHover rounded-lg transition-colors"
+          >
+            Contato
+          </a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ======================================================================
+         SEÇÃO 2: HERO SECTION
+         ====================================================================== -->
+    <section
+      id="inicio"
+      class="relative pt-28 pb-14 lg:pt-40 lg:pb-28 border-b border-brand-border/60 overflow-hidden"
+    >
+      <!-- Elementos sutis de atmosfera tech (sem ocultar conteúdo) -->
+      <div class="pointer-events-none absolute inset-0 hero-grid-bg" aria-hidden="true"></div>
+      <div class="pointer-events-none absolute inset-0 hero-glow" aria-hidden="true"></div>
+
+      <div class="relative max-w-6xl mx-auto px-5 sm:px-6 lg:px-8">
+        <div class="max-w-3xl">
+          <!-- Badge discreto de disponibilidade -->
+          <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-brand-surface border border-brand-border text-xs sm:text-sm font-medium text-brand-muted mb-6">
+            <span class="w-2 h-2 rounded-full bg-brand-accent shrink-0" aria-hidden="true"></span>
+            <span>Disponível para oportunidades em Dados &amp; Tech</span>
+          </div>
+
+          <!-- Título Principal (H1) -->
+          <h1 class="font-heading text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-brand-text leading-[1.1]">
+            Leonardo Souza
+          </h1>
+
+          <!-- Subtítulo -->
+          <p class="font-heading mt-4 text-lg sm:text-2xl font-semibold text-brand-accent leading-snug">
+            Analista de Dados Júnior &amp; Desenvolvedor de Sistemas
+          </p>
+
+          <!-- Breve Descrição -->
+          <p class="mt-5 text-base sm:text-lg text-brand-muted leading-relaxed max-w-2xl">
+            Transformo dados em decisões estratégicas e desenvolvo soluções web eficientes utilizando
+            <span class="text-brand-text font-medium">Python</span>,
+            <span class="text-brand-text font-medium">SQL</span>,
+            <span class="text-brand-text font-medium">Business Intelligence</span> e
+            <span class="text-brand-text font-medium">PHP</span>.
+          </p>
+
+          <!-- Botões de Ação (CTAs) -->
+          <div class="mt-8 sm:mt-10 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 sm:gap-4">
+            <a
+              href="#projetos"
+              class="inline-flex items-center justify-center gap-2 px-6 py-3.5 text-sm sm:text-base font-semibold text-white bg-brand-accent hover:bg-brand-accentHover rounded-lg transition-colors"
+            >
+              <span>Ver Projetos</span>
+              <!-- Ícone Seta Direita (Lucide) -->
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </a>
+
+            <a
+              href="#contato"
+              class="inline-flex items-center justify-center gap-2 px-6 py-3.5 text-sm sm:text-base font-semibold text-brand-text bg-brand-surface hover:bg-brand-border/70 border border-brand-border hover:border-gray-600 rounded-lg transition-colors"
+            >
+              <span>Entrar em Contato</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SEÇÃO 3: SOBRE MIM
+         ====================================================================== -->
+    <section id="sobre" class="py-12 lg:py-20 border-b border-brand-border/60">
+      <div class="max-w-6xl mx-auto px-5 sm:px-6 lg:px-8">
+        <!-- Cabeçalho da Seção -->
+        <div class="mb-8 lg:mb-12">
+          <span class="text-xs font-semibold uppercase tracking-widest text-brand-accent">
+            Sobre Mim
+          </span>
+          <h2 class="font-heading mt-2 text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-brand-text">
+            Unindo visão analítica e engenharia de software
+          </h2>
+        </div>
+
+        <!-- Grid 2 Colunas (Desktop) -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+          <!-- Coluna Esquerda: Trajetória -->
+          <div class="lg:col-span-7 space-y-5 text-base text-brand-muted leading-relaxed">
+            <p>
+              Sou estudante do curso <strong class="text-brand-text font-semibold">Técnico em Desenvolvimento de Sistemas no IFSP Câmpus Guarulhos</strong>, onde construo uma base sólida em programação, modelagem de bancos de dados relacionais, desenvolvimento web e infraestrutura de sistemas.
+            </p>
+            <p>
+              Atualmente, atuo como <strong class="text-brand-text font-semibold">aprendiz em um escritório de contabilidade</strong>, realizando a consulta e análise cadastral de CNPJs (MEI e Simples Nacional), identificando inconsistências operacionais e propondo soluções práticas para otimizar rotinas e fluxos internos.
+            </p>
+            <p>
+              Meu objetivo é consolidar minha carreira em <strong class="text-brand-text font-semibold">Análise de Dados Júnior</strong>, combinando raciocínio lógico, Python, SQL e automação de processos para apoiar equipes e empresas com indicadores confiáveis e sistemas bem estruturados.
+            </p>
+          </div>
+
+          <!-- Coluna Direita: Card de Destaques Rápidos -->
+          <aside class="lg:col-span-5 bg-brand-surface border border-brand-border rounded-xl p-6 sm:p-7">
+            <h3 class="font-heading text-sm font-semibold uppercase tracking-wider text-brand-muted mb-5">
+              Destaques Rápidos
+            </h3>
+
+            <div class="divide-y divide-brand-border">
+              <!-- Fato 1: Formação -->
+              <div class="py-4 first:pt-0 flex items-start gap-4">
+                <div class="w-10 h-10 rounded-lg bg-brand-accent/10 border border-brand-accent/20 flex items-center justify-center text-brand-accent shrink-0">
+                  <!-- Ícone GraduationCap (Lucide) -->
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" />
+                    <path d="M22 10v6" />
+                    <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" />
+                  </svg>
+                </div>
+                <div>
+                  <p class="text-xs font-medium uppercase tracking-wider text-brand-muted">Formação</p>
+                  <p class="font-heading text-base font-semibold text-brand-text mt-0.5">IFSP — Câmpus Guarulhos</p>
+                  <p class="text-sm text-brand-muted mt-0.5">Téc. em Desenvolvimento de Sistemas</p>
+                </div>
+              </div>
+
+              <!-- Fato 2: Foco -->
+              <div class="py-4 flex items-start gap-4">
+                <div class="w-10 h-10 rounded-lg bg-brand-accent/10 border border-brand-accent/20 flex items-center justify-center text-brand-accent shrink-0">
+                  <!-- Ícone BarChart3 (Lucide) -->
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M3 3v18h18" />
+                    <path d="M18 17V9" />
+                    <path d="M13 17V5" />
+                    <path d="M8 17v-3" />
+                  </svg>
+                </div>
+                <div>
+                  <p class="text-xs font-medium uppercase tracking-wider text-brand-muted">Foco</p>
+                  <p class="font-heading text-base font-semibold text-brand-text mt-0.5">Dados &amp; BI / Web</p>
+                  <p class="text-sm text-brand-muted mt-0.5">Análise de Dados, SQL, Python e PHP</p>
+                </div>
+              </div>
+
+              <!-- Fato 3: Localização -->
+              <div class="py-4 last:pb-0 flex items-start gap-4">
+                <div class="w-10 h-10 rounded-lg bg-brand-accent/10 border border-brand-accent/20 flex items-center justify-center text-brand-accent shrink-0">
+                  <!-- Ícone MapPin (Lucide) -->
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                </div>
+                <div>
+                  <p class="text-xs font-medium uppercase tracking-wider text-brand-muted">Localização</p>
+                  <p class="font-heading text-base font-semibold text-brand-text mt-0.5">São Paulo - SP</p>
+                  <p class="text-sm text-brand-muted mt-0.5">Disponível para presencial, híbrido ou remoto</p>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SEÇÃO 4: HABILIDADES (STACK TÉCNICA)
+         ====================================================================== -->
+    <section id="habilidades" class="py-12 lg:py-20 border-b border-brand-border/60">
+      <div class="max-w-6xl mx-auto px-5 sm:px-6 lg:px-8">
+        <!-- Cabeçalho da Seção -->
+        <div class="mb-8 lg:mb-12 max-w-2xl">
+          <span class="text-xs font-semibold uppercase tracking-widest text-brand-accent">
+            Stack Técnica
+          </span>
+          <h2 class="font-heading mt-2 text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-brand-text">
+            Habilidades &amp; Tecnologias
+          </h2>
+          <p class="mt-3 text-base text-brand-muted">
+            Ferramentas e linguagens que utilizo no dia a dia para analisar dados, construir sistemas web e automatizar processos.
+          </p>
+        </div>
+
+        <!-- Grid de 3 Cards por Categoria -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Categoria 1: Dados & BI -->
+          <article class="bg-brand-surface border border-brand-border hover:border-brand-accent/40 rounded-xl p-6 transition-colors flex flex-col">
+            <div class="flex items-center gap-3.5 mb-5">
+              <div class="w-10 h-10 rounded-lg bg-brand-accent/10 border border-brand-accent/20 flex items-center justify-center text-brand-accent shrink-0">
+                <!-- Ícone Database (Lucide) -->
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <ellipse cx="12" cy="5" rx="9" ry="3" />
+                  <path d="M3 5v14a9 3 0 0 0 18 0V5" />
+                  <path d="M3 12a9 3 0 0 0 18 0" />
+                </svg>
+              </div>
+              <h3 class="font-heading text-lg font-bold text-brand-text">Dados &amp; BI</h3>
+            </div>
+
+            <p class="text-sm text-brand-muted mb-5 leading-relaxed">
+              Extração, limpeza, modelagem e visualização de dados para geração de indicadores de negócio.
+            </p>
+
+            <ul class="flex flex-wrap gap-2 mt-auto">
+              <li class="px-3 py-1.5 text-xs font-medium text-brand-text bg-brand-bg border border-brand-border rounded-lg">Python</li>
+              <li class="px-3 py-1.5 text-xs font-medium text-brand-text bg-brand-bg border border-brand-border rounded-lg">Pandas</li>
+              <li class="px-3 py-1.5 text-xs font-medium text-brand-text bg-brand-bg border border-brand-border rounded-lg">SQL</li>
+              <li class="px-3 py-1.5 text-xs font-medium text-brand-text bg-brand-bg border border-brand-border rounded-lg">MySQL</li>
+              <li class="px-3 py-1.5 text-xs font-medium text-brand-text bg-brand-bg border border-brand-border rounded-lg">SQLite</li>
+              <li class="px-3 py-1.5 text-xs font-medium text-brand-text bg-brand-bg border border-brand-border rounded-lg">Business Intelligence</li>
+              <li class="px-3 py-1.5 text-xs font-medium text-brand-text bg-brand-bg border border-brand-border rounded-lg">Google Colab</li>
+            </ul>
+          </article>
+
+          <!-- Categoria 2: Desenvolvimento Web -->
+          <article class="bg-brand-surface border border-brand-border hover:border-brand-accent/40 rounded-xl p-6 transition-colors flex flex-col">
+            <div class="flex items-center gap-3.5 mb-5">
+              <div class="w-10 h-10 rounded-lg bg-brand-accent/10 border border-brand-accent/20 flex items-center justify-center text-brand-accent shrink-0">
+                <!-- Ícone Code2 (Lucide) -->
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m18 16 4-4-4-4" />
+                  <path d="m6 8-4 4 4 4" />
+                  <path d="m14.5 4-5 16" />
+                </svg>
+              </div>
+              <h3 class="font-heading text-lg font-bold text-brand-text">Desenvolvimento Web</h3>
+            </div>
+
+            <p class="text-sm text-brand-muted mb-5 leading-relaxed">
+              Construção de aplicações web completas, interfaces responsivas e sistemas integrados a bancos de dados.
+            </p>
+
+            <ul class="flex flex-wrap gap-2 mt-auto">
+              <li class="px-3 py-1.5 text-xs font-medium text-brand-text bg-brand-bg border border-brand-border rounded-lg">PHP</li>
+              <li class="px-3 py-1.5 text-xs font-medium text-brand-text bg-brand-bg border border-brand-border rounded-lg">HTML5</li>
+              <li class="px-3 py-1.5 text-xs font-medium text-brand-text bg-brand-bg border border-brand-border rounded-lg">CSS3</li>
+              <li class="px-3 py-1.5 text-xs font-medium text-brand-text bg-brand-bg border border-brand-border rounded-lg">JavaScript</li>
+              <li class="px-3 py-1.5 text-xs font-medium text-brand-text bg-brand-bg border border-brand-border rounded-lg">XAMPP</li>
+            </ul>
+          </article>
+
+          <!-- Categoria 3: Ferramentas & Automação -->
+          <article class="bg-brand-surface border border-brand-border hover:border-brand-accent/40 rounded-xl p-6 transition-colors flex flex-col">
+            <div class="flex items-center gap-3.5 mb-5">
+              <div class="w-10 h-10 rounded-lg bg-brand-accent/10 border border-brand-accent/20 flex items-center justify-center text-brand-accent shrink-0">
+                <!-- Ícone Workflow (Lucide) -->
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="8" height="8" x="3" y="3" rx="2" />
+                  <path d="M7 11v4a2 2 0 0 0 2 2h4" />
+                  <rect width="8" height="8" x="13" y="13" rx="2" />
+                </svg>
+              </div>
+              <h3 class="font-heading text-lg font-bold text-brand-text">Ferramentas &amp; Automação</h3>
+            </div>
+
+            <p class="text-sm text-brand-muted mb-5 leading-relaxed">
+              Versionamento de código, ambientes containerizados, servidores Linux e orquestração de rotinas.
+            </p>
+
+            <ul class="flex flex-wrap gap-2 mt-auto">
+              <li class="px-3 py-1.5 text-xs font-medium text-brand-text bg-brand-bg border border-brand-border rounded-lg">Git</li>
+              <li class="px-3 py-1.5 text-xs font-medium text-brand-text bg-brand-bg border border-brand-border rounded-lg">GitHub</li>
+              <li class="px-3 py-1.5 text-xs font-medium text-brand-text bg-brand-bg border border-brand-border rounded-lg">Docker</li>
+              <li class="px-3 py-1.5 text-xs font-medium text-brand-text bg-brand-bg border border-brand-border rounded-lg">Linux</li>
+              <li class="px-3 py-1.5 text-xs font-medium text-brand-text bg-brand-bg border border-brand-border rounded-lg">n8n</li>
+              <li class="px-3 py-1.5 text-xs font-medium text-brand-text bg-brand-bg border border-brand-border rounded-lg">VS Code</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SEÇÃO 5: PROJETOS EM DESTAQUE
+         ====================================================================== -->
+    <section id="projetos" class="py-12 lg:py-20 border-b border-brand-border/60">
+      <div class="max-w-6xl mx-auto px-5 sm:px-6 lg:px-8">
+        <!-- Cabeçalho da Seção -->
+        <div class="mb-8 lg:mb-12 max-w-2xl">
+          <span class="text-xs font-semibold uppercase tracking-widest text-brand-accent">
+            Portfólio
+          </span>
+          <h2 class="font-heading mt-2 text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-brand-text">
+            Projetos em Destaque
+          </h2>
+          <p class="mt-3 text-base text-brand-muted">
+            Soluções práticas desenvolvidas com foco em resolução de problemas reais, organização de dados e eficiência operacional.
+          </p>
+        </div>
+
+        <!-- Grid de 3 Cards de Projetos -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+
+          <!-- Projeto 1: KLOP — Sistema de Gestão de Estoque -->
+          <article class="bg-brand-surface border border-brand-border hover:border-brand-accent/40 rounded-xl overflow-hidden transition-colors flex flex-col">
+            <!-- Capa Placeholder Estilizada -->
+            <div class="relative h-44 bg-gradient-to-br from-[#131C2E] via-[#0F172A] to-[#0B0F19] border-b border-brand-border flex items-center justify-center overflow-hidden">
+              <div class="absolute inset-0 project-cover-dots" aria-hidden="true"></div>
+              <div class="relative flex flex-col items-center gap-2.5">
+                <div class="w-12 h-12 rounded-xl bg-brand-accent/15 border border-brand-accent/30 flex items-center justify-center text-brand-accent">
+                  <!-- Ícone Boxes / Estoque (Lucide) -->
+                  <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m7.5 4.27 9 5.15" />
+                    <path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+                    <path d="m3.3 7 8.7 5 8.7-5" />
+                    <path d="M12 22V12" />
+                  </svg>
+                </div>
+                <span class="text-[11px] font-semibold uppercase tracking-widest text-brand-muted">
+                  Sistema Web &bull; Gestão
+                </span>
+              </div>
+            </div>
+
+            <!-- Conteúdo do Card -->
+            <div class="p-6 flex flex-col flex-1">
+              <h3 class="font-heading text-lg font-bold text-brand-text leading-snug">
+                KLOP — Sistema de Gestão de Estoque
+              </h3>
+
+              <p class="mt-2.5 text-sm text-brand-muted leading-relaxed">
+                Aplicação web em PHP e MySQL com dashboard de semáforo de estoque, controle transacional de entradas/saídas, CRUD de categorias e autenticação por perfil.
+              </p>
+
+              <!-- Tags das Tecnologias -->
+              <ul class="mt-5 flex flex-wrap gap-2">
+                <li class="px-2.5 py-1 text-xs font-medium text-brand-accent bg-brand-accent/10 border border-brand-accent/20 rounded-md">PHP</li>
+                <li class="px-2.5 py-1 text-xs font-medium text-brand-accent bg-brand-accent/10 border border-brand-accent/20 rounded-md">MySQL</li>
+                <li class="px-2.5 py-1 text-xs font-medium text-brand-accent bg-brand-accent/10 border border-brand-accent/20 rounded-md">HTML5/CSS3</li>
+                <li class="px-2.5 py-1 text-xs font-medium text-brand-accent bg-brand-accent/10 border border-brand-accent/20 rounded-md">SQL</li>
+              </ul>
+
+              <!-- Botões de Ação -->
+              <div class="mt-6 pt-5 border-t border-brand-border flex items-center gap-3">
+                <!-- TODO: Substituir '#' pelo link do repositório GitHub do projeto KLOP -->
+                <a
+                  href="#"
+                  class="flex-1 inline-flex items-center justify-center gap-1.5 px-3.5 py-2 text-xs sm:text-sm font-semibold text-white bg-brand-accent hover:bg-brand-accentHover rounded-lg transition-colors"
+                >
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+                    <path d="M9 18c-4.51 2-5-2-7-2" />
+                  </svg>
+                  <span>Ver Código</span>
+                </a>
+
+                <button
+                  type="button"
+                  data-project-id="klop"
+                  class="open-project-modal flex-1 inline-flex items-center justify-center gap-1.5 px-3.5 py-2 text-xs sm:text-sm font-semibold text-brand-text bg-brand-bg hover:bg-brand-border/70 border border-brand-border rounded-lg transition-colors"
+                >
+                  <span>Detalhes</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projeto 2: Análise Exploratória de Dados -->
+          <article class="bg-brand-surface border border-brand-border hover:border-brand-accent/40 rounded-xl overflow-hidden transition-colors flex flex-col">
+            <!-- Capa Placeholder Estilizada -->
+            <div class="relative h-44 bg-gradient-to-br from-[#101D33] via-[#0F172A] to-[#0B0F19] border-b border-brand-border flex items-center justify-center overflow-hidden">
+              <div class="absolute inset-0 project-cover-dots" aria-hidden="true"></div>
+              <div class="relative flex flex-col items-center gap-2.5">
+                <div class="w-12 h-12 rounded-xl bg-brand-accent/15 border border-brand-accent/30 flex items-center justify-center text-brand-accent">
+                  <!-- Ícone LineChart (Lucide) -->
+                  <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M3 3v18h18" />
+                    <path d="m19 9-5 5-4-4-3 3" />
+                  </svg>
+                </div>
+                <span class="text-[11px] font-semibold uppercase tracking-widest text-brand-muted">
+                  Dados &amp; Analytics
+                </span>
+              </div>
+            </div>
+
+            <!-- Conteúdo do Card -->
+            <div class="p-6 flex flex-col flex-1">
+              <h3 class="font-heading text-lg font-bold text-brand-text leading-snug">
+                Análise Exploratória de Dados
+              </h3>
+
+              <p class="mt-2.5 text-sm text-brand-muted leading-relaxed">
+                Estudo e limpeza de bases de dados reais utilizando Python, Pandas e SQL para geração de insights e indicadores de negócio.
+              </p>
+
+              <!-- Tags das Tecnologias -->
+              <ul class="mt-5 flex flex-wrap gap-2">
+                <li class="px-2.5 py-1 text-xs font-medium text-brand-accent bg-brand-accent/10 border border-brand-accent/20 rounded-md">Python</li>
+                <li class="px-2.5 py-1 text-xs font-medium text-brand-accent bg-brand-accent/10 border border-brand-accent/20 rounded-md">Pandas</li>
+                <li class="px-2.5 py-1 text-xs font-medium text-brand-accent bg-brand-accent/10 border border-brand-accent/20 rounded-md">SQL</li>
+                <li class="px-2.5 py-1 text-xs font-medium text-brand-accent bg-brand-accent/10 border border-brand-accent/20 rounded-md">Google Colab</li>
+              </ul>
+
+              <!-- Botões de Ação -->
+              <div class="mt-6 pt-5 border-t border-brand-border flex items-center gap-3">
+                <!-- TODO: Substituir '#' pelo link do repositório GitHub do projeto de Análise Exploratória -->
+                <a
+                  href="#"
+                  class="flex-1 inline-flex items-center justify-center gap-1.5 px-3.5 py-2 text-xs sm:text-sm font-semibold text-white bg-brand-accent hover:bg-brand-accentHover rounded-lg transition-colors"
+                >
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+                    <path d="M9 18c-4.51 2-5-2-7-2" />
+                  </svg>
+                  <span>Ver Código</span>
+                </a>
+
+                <button
+                  type="button"
+                  data-project-id="eda"
+                  class="open-project-modal flex-1 inline-flex items-center justify-center gap-1.5 px-3.5 py-2 text-xs sm:text-sm font-semibold text-brand-text bg-brand-bg hover:bg-brand-border/70 border border-brand-border rounded-lg transition-colors"
+                >
+                  <span>Detalhes</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projeto 3: Automação de Fluxos e Processos -->
+          <article class="bg-brand-surface border border-brand-border hover:border-brand-accent/40 rounded-xl overflow-hidden transition-colors flex flex-col">
+            <!-- Capa Placeholder Estilizada -->
+            <div class="relative h-44 bg-gradient-to-br from-[#141E30] via-[#0F172A] to-[#0B0F19] border-b border-brand-border flex items-center justify-center overflow-hidden">
+              <div class="absolute inset-0 project-cover-dots" aria-hidden="true"></div>
+              <div class="relative flex flex-col items-center gap-2.5">
+                <div class="w-12 h-12 rounded-xl bg-brand-accent/15 border border-brand-accent/30 flex items-center justify-center text-brand-accent">
+                  <!-- Ícone Cpu / Automação (Lucide) -->
+                  <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="16" height="16" x="4" y="4" rx="2" />
+                    <rect width="6" height="6" x="9" y="9" rx="1" />
+                    <path d="M15 2v2" />
+                    <path d="M15 20v2" />
+                    <path d="M2 15h2" />
+                    <path d="M2 9h2" />
+                    <path d="M20 15h2" />
+                    <path d="M20 9h2" />
+                    <path d="M9 2v2" />
+                    <path d="M9 20v2" />
+                  </svg>
+                </div>
+                <span class="text-[11px] font-semibold uppercase tracking-widest text-brand-muted">
+                  Automação &amp; APIs
+                </span>
+              </div>
+            </div>
+
+            <!-- Conteúdo do Card -->
+            <div class="p-6 flex flex-col flex-1">
+              <h3 class="font-heading text-lg font-bold text-brand-text leading-snug">
+                Automação de Fluxos e Processos
+              </h3>
+
+              <p class="mt-2.5 text-sm text-brand-muted leading-relaxed">
+                Integração de ferramentas e automação de rotinas operacionais utilizando n8n e APIs para reduzir tarefas manuais repetitivas.
+              </p>
+
+              <!-- Tags das Tecnologias -->
+              <ul class="mt-5 flex flex-wrap gap-2">
+                <li class="px-2.5 py-1 text-xs font-medium text-brand-accent bg-brand-accent/10 border border-brand-accent/20 rounded-md">n8n</li>
+                <li class="px-2.5 py-1 text-xs font-medium text-brand-accent bg-brand-accent/10 border border-brand-accent/20 rounded-md">APIs REST</li>
+                <li class="px-2.5 py-1 text-xs font-medium text-brand-accent bg-brand-accent/10 border border-brand-accent/20 rounded-md">Webhooks</li>
+                <li class="px-2.5 py-1 text-xs font-medium text-brand-accent bg-brand-accent/10 border border-brand-accent/20 rounded-md">Docker</li>
+              </ul>
+
+              <!-- Botões de Ação -->
+              <div class="mt-6 pt-5 border-t border-brand-border flex items-center gap-3">
+                <!-- TODO: Substituir '#' pelo link do repositório GitHub do projeto de Automação -->
+                <a
+                  href="#"
+                  class="flex-1 inline-flex items-center justify-center gap-1.5 px-3.5 py-2 text-xs sm:text-sm font-semibold text-white bg-brand-accent hover:bg-brand-accentHover rounded-lg transition-colors"
+                >
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+                    <path d="M9 18c-4.51 2-5-2-7-2" />
+                  </svg>
+                  <span>Ver Código</span>
+                </a>
+
+                <button
+                  type="button"
+                  data-project-id="automation"
+                  class="open-project-modal flex-1 inline-flex items-center justify-center gap-1.5 px-3.5 py-2 text-xs sm:text-sm font-semibold text-brand-text bg-brand-bg hover:bg-brand-border/70 border border-brand-border rounded-lg transition-colors"
+                >
+                  <span>Detalhes</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SEÇÃO 6: EXPERIÊNCIA & FORMAÇÃO (Linha do tempo vertical)
+         ====================================================================== -->
+    <section id="experiencia" class="py-12 lg:py-20 border-b border-brand-border/60">
+      <div class="max-w-6xl mx-auto px-5 sm:px-6 lg:px-8">
+        <!-- Cabeçalho da Seção -->
+        <div class="mb-8 lg:mb-12 max-w-2xl">
+          <span class="text-xs font-semibold uppercase tracking-widest text-brand-accent">
+            Trajetória
+          </span>
+          <h2 class="font-heading mt-2 text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-brand-text">
+            Experiência &amp; Formação
+          </h2>
+          <p class="mt-3 text-base text-brand-muted">
+            Vivência profissional e base acadêmica em constante evolução na área de dados e tecnologia.
+          </p>
+        </div>
+
+        <!-- Linha do Tempo Vertical -->
+        <div class="relative max-w-3xl pl-8 sm:pl-10 space-y-6 before:content-[''] before:absolute before:left-[11px] before:top-2 before:bottom-2 before:w-px before:bg-brand-border">
+
+          <!-- Item 1: Aprendiz em Escritório de Contabilidade -->
+          <article class="relative bg-brand-surface border border-brand-border rounded-xl p-6">
+            <!-- Marcador da Timeline -->
+            <span
+              class="absolute -left-[29px] sm:-left-[37px] top-6 w-4 h-4 rounded-full bg-brand-accent ring-4 ring-brand-bg"
+              aria-hidden="true"
+            ></span>
+
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+              <h3 class="font-heading text-lg font-bold text-brand-text">
+                Aprendiz em Escritório de Contabilidade
+              </h3>
+              <span class="inline-flex items-center self-start sm:self-auto px-3 py-1 rounded-full text-xs font-semibold text-brand-accent bg-brand-accent/10 border border-brand-accent/20">
+                Atual
+              </span>
+            </div>
+
+            <p class="mt-3 text-sm sm:text-base text-brand-muted leading-relaxed">
+              Consulta e análise cadastral de CNPJs (MEI e Simples Nacional), verificação de regularidade fiscal e proposição de soluções operacionais para otimizar o atendimento e a organização de dados internos.
+            </p>
+          </article>
+
+          <!-- Item 2: Técnico em Desenvolvimento de Sistemas — IFSP -->
+          <article class="relative bg-brand-surface border border-brand-border rounded-xl p-6">
+            <!-- Marcador da Timeline -->
+            <span
+              class="absolute -left-[29px] sm:-left-[37px] top-6 w-4 h-4 rounded-full bg-brand-surface border-2 border-brand-accent ring-4 ring-brand-bg"
+              aria-hidden="true"
+            ></span>
+
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+              <h3 class="font-heading text-lg font-bold text-brand-text">
+                Técnico em Desenvolvimento de Sistemas — IFSP Câmpus Guarulhos
+              </h3>
+              <span class="inline-flex items-center self-start sm:self-auto px-3 py-1 rounded-full text-xs font-medium text-brand-muted bg-brand-bg border border-brand-border">
+                Em andamento
+              </span>
+            </div>
+
+            <p class="mt-3 text-sm sm:text-base text-brand-muted leading-relaxed">
+              Formação técnica abrangendo desenvolvimento web, bancos de dados relacionais, modelagem de sistemas, lógica de programação e fundamentos de infraestrutura e redes.
+            </p>
+          </article>
+
+          <!-- Item 3: Formação Complementar -->
+          <article class="relative bg-brand-surface border border-brand-border rounded-xl p-6">
+            <!-- Marcador da Timeline -->
+            <span
+              class="absolute -left-[29px] sm:-left-[37px] top-6 w-4 h-4 rounded-full bg-brand-surface border-2 border-gray-500 ring-4 ring-brand-bg"
+              aria-hidden="true"
+            ></span>
+
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+              <h3 class="font-heading text-lg font-bold text-brand-text">
+                Formação Complementar
+              </h3>
+              <span class="inline-flex items-center self-start sm:self-auto px-3 py-1 rounded-full text-xs font-medium text-brand-muted bg-brand-bg border border-brand-border">
+                Certificações &amp; Cursos
+              </span>
+            </div>
+
+            <p class="mt-3 text-sm sm:text-base text-brand-muted leading-relaxed">
+              Cursos de SQL e Análise de Dados pela <strong class="text-brand-text font-medium">Alura</strong> e formação em desenvolvimento profissional e mercado de trabalho pelo programa <strong class="text-brand-text font-medium">Coletivo Coca-Cola Jovem</strong>.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SEÇÃO 7: CONTATO
+         ====================================================================== -->
+    <section id="contato" class="py-12 lg:py-20">
+      <div class="max-w-6xl mx-auto px-5 sm:px-6 lg:px-8">
+        <div class="bg-brand-surface border border-brand-border rounded-xl p-6 sm:p-10 lg:p-12">
+          <!-- Chamada Direta -->
+          <div class="max-w-2xl">
+            <span class="text-xs font-semibold uppercase tracking-widest text-brand-accent">
+              Contato
+            </span>
+            <h2 class="font-heading mt-2 text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-brand-text">
+              Vamos conversar?
+            </h2>
+            <p class="mt-3 text-base text-brand-muted leading-relaxed">
+              Estou aberto a oportunidades de estágio, vagas júnior em Análise de Dados, Business Intelligence ou Desenvolvimento Web, além de projetos e conexões profissionais.
+            </p>
+          </div>
+
+          <!-- Grid de Cards de Contato -->
+          <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-4">
+
+            <!-- Card 1: LinkedIn -->
+            <a
+              href="https://www.linkedin.com/in/leonardo-souza-3ab7b12b0/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="group bg-brand-bg border border-brand-border hover:border-brand-accent/60 rounded-xl p-5 flex items-center gap-4 transition-colors"
+            >
+              <div class="w-11 h-11 rounded-lg bg-brand-accent/10 border border-brand-accent/20 flex items-center justify-center text-brand-accent shrink-0">
+                <!-- Ícone LinkedIn (Lucide) -->
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                  <rect width="4" height="12" x="2" y="9" />
+                  <circle cx="4" cy="4" r="2" />
+                </svg>
+              </div>
+              <div class="min-w-0">
+                <p class="text-xs font-medium uppercase tracking-wider text-brand-muted">LinkedIn</p>
+                <p class="font-heading text-sm sm:text-base font-semibold text-brand-text group-hover:text-brand-accent transition-colors truncate">
+                  /in/leonardo-souza
+                </p>
+              </div>
+            </a>
+
+            <!-- Card 2: E-mail -->
+            <a
+              href="mailto:leo2008.albuquerque@gmail.com"
+              class="group bg-brand-bg border border-brand-border hover:border-brand-accent/60 rounded-xl p-5 flex items-center gap-4 transition-colors"
+            >
+              <div class="w-11 h-11 rounded-lg bg-brand-accent/10 border border-brand-accent/20 flex items-center justify-center text-brand-accent shrink-0">
+                <!-- Ícone Mail (Lucide) -->
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="16" x="2" y="4" rx="2" />
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg>
+              </div>
+              <div class="min-w-0">
+                <p class="text-xs font-medium uppercase tracking-wider text-brand-muted">E-mail</p>
+                <p class="font-heading text-sm sm:text-base font-semibold text-brand-text group-hover:text-brand-accent transition-colors truncate">
+                  leo2008.albuquerque@gmail.com
+                </p>
+              </div>
+            </a>
+
+            <!-- Card 3: GitHub (Placeholder fácil de editar) -->
+            <!-- TODO: Substituir '#' pela URL do seu perfil GitHub (ex.: https://github.com/seu-usuario) -->
+            <a
+              href="#"
+              class="group bg-brand-bg border border-brand-border hover:border-brand-accent/60 rounded-xl p-5 flex items-center gap-4 transition-colors"
+            >
+              <div class="w-11 h-11 rounded-lg bg-brand-accent/10 border border-brand-accent/20 flex items-center justify-center text-brand-accent shrink-0">
+                <!-- Ícone GitHub (Lucide) -->
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+                  <path d="M9 18c-4.51 2-5-2-7-2" />
+                </svg>
+              </div>
+              <div class="min-w-0">
+                <p class="text-xs font-medium uppercase tracking-wider text-brand-muted">GitHub</p>
+                <p class="font-heading text-sm sm:text-base font-semibold text-brand-text group-hover:text-brand-accent transition-colors truncate">
+                  github.com/leonardo-souza
+                </p>
+              </div>
+            </a>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================================================
+       RODAPÉ MINIMALISTA
+       ======================================================================== -->
+  <footer class="border-t border-brand-border/80 py-8">
+    <div class="max-w-6xl mx-auto px-5 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-brand-muted">
+      <p>&copy; 2026 Leonardo Souza. Todos os direitos reservados.</p>
+      <a href="#inicio" class="hover:text-brand-text transition-colors inline-flex items-center gap-1.5">
+        <span>Voltar ao topo</span>
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m18 15-6-6-6 6" />
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       MODAL DE DETALHES DO PROJETO (Interativo via Vanilla JS)
+       ======================================================================== -->
+  <div
+    id="project-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/75 backdrop-blur-sm"
+  >
+    <div class="bg-brand-surface border border-brand-border rounded-xl max-w-xl w-full p-6 sm:p-8 shadow-2xl">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <span id="modal-category" class="text-xs font-semibold uppercase tracking-widest text-brand-accent"></span>
+          <h3 id="modal-title" class="font-heading mt-1 text-xl sm:text-2xl font-bold text-brand-text"></h3>
+        </div>
+        <button
+          id="close-project-modal"
+          type="button"
+          aria-label="Fechar detalhes do projeto"
+          class="w-9 h-9 rounded-lg border border-brand-border bg-brand-bg text-brand-muted hover:text-brand-text hover:border-gray-600 flex items-center justify-center transition-colors shrink-0"
+        >
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="mt-5 space-y-4 text-sm text-brand-muted leading-relaxed">
+        <div>
+          <h4 class="font-heading text-xs font-semibold uppercase tracking-wider text-brand-text mb-1">
+            Problema &amp; Contexto
+          </h4>
+          <p id="modal-problem"></p>
+        </div>
+
+        <div>
+          <h4 class="font-heading text-xs font-semibold uppercase tracking-wider text-brand-text mb-1">
+            Solução Desenvolvida
+          </h4>
+          <p id="modal-solution"></p>
+        </div>
+
+        <div>
+          <h4 class="font-heading text-xs font-semibold uppercase tracking-wider text-brand-text mb-2">
+            Principais Recursos
+          </h4>
+          <ul id="modal-highlights" class="space-y-1.5 list-disc list-inside text-brand-muted"></ul>
+        </div>
+      </div>
+
+      <div id="modal-tags" class="mt-6 flex flex-wrap gap-2"></div>
+
+      <div class="mt-6 pt-5 border-t border-brand-border flex justify-end gap-3">
+        <button
+          id="modal-close-secondary"
+          type="button"
+          class="px-4 py-2 text-sm font-semibold text-brand-text bg-brand-bg hover:bg-brand-border/70 border border-brand-border rounded-lg transition-colors"
+        >
+          Fechar
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts (Vanilla JS) -->
+  <script src="script.js"></script>
+</body>
+</html>

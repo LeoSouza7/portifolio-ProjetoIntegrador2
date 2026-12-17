@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Identidade Visual &amp; Design System — Portfólio Leonardo Souza</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans (Títulos) & Inter (Textos) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              bg: '#0B0F19',
+              surface: '#111827',
+              border: '#1F2937',
+              accent: '#3B82F6',
+              accentHover: '#2563EB',
+              text: '#F9FAFB',
+              muted: '#9CA3AF',
+            },
+          },
+          fontFamily: {
+            heading: ['"Plus Jakarta Sans"', 'sans-serif'],
+            sans: ['"Inter"', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Configurações base para captura limpa em 1440px (sem animações de entrada) */
+    html,
+    body {
+      background-color: #0B0F19;
+      color: #F9FAFB;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    h1, h2, h3, h4, .font-heading {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+
+    .board-grid-bg {
+      background-image:
+        linear-gradient(to right, rgba(31, 41, 55, 0.28) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(31, 41, 55, 0.28) 1px, transparent 1px);
+      background-size: 48px 48px;
+      mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.9) 0%, transparent 100%);
+      -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.9) 0%, transparent 100%);
+    }
+  </style>
+</head>
+
+<body class="bg-brand-bg text-brand-text min-h-screen">
+
+  <!-- ========================================================================
+       FRAME DE APRESENTAÇÃO FIXO PARA DESKTOP (1440px) — IMPORTAÇÃO NO FIGMA
+       ======================================================================== -->
+  <div class="w-[1440px] mx-auto bg-brand-bg relative overflow-hidden">
+
+    <!-- ======================================================================
+         SEÇÃO 1: CABEÇALHO DO DESIGN SYSTEM
+         ====================================================================== -->
+    <header class="relative px-20 pt-16 pb-14 border-b border-brand-border">
+      <!-- Grade sutil decorativa no topo -->
+      <div class="pointer-events-none absolute inset-0 board-grid-bg" aria-hidden="true"></div>
+
+      <div class="relative flex items-end justify-between gap-10">
+        <div>
+          <!-- Tag discreta -->
+          <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-brand-surface border border-brand-border mb-5">
+            <span class="w-2 h-2 rounded-full bg-brand-accent" aria-hidden="true"></span>
+            <span class="text-xs font-semibold uppercase tracking-[0.14em] text-brand-accent">
+              PROJETO INTEGRADOR II — 1ª ENTREGA
+            </span>
+          </div>
+
+          <!-- Título Principal -->
+          <h1 class="font-heading text-5xl font-extrabold tracking-tight text-brand-text leading-tight">
+            Identidade Visual &amp; Design System
+          </h1>
+
+          <!-- Subtítulo -->
+          <p class="mt-3 text-xl font-medium text-brand-muted">
+            Portfólio Pessoal — <span class="text-brand-text">Leonardo Souza</span>
+          </p>
+        </div>
+
+        <!-- Bloco de Metadados do Artboard -->
+        <div class="bg-brand-surface border border-brand-border rounded-xl px-6 py-4 flex items-center gap-8 shrink-0">
+          <div>
+            <p class="text-[11px] font-semibold uppercase tracking-widest text-brand-muted">Tema</p>
+            <p class="font-heading text-sm font-semibold text-brand-text mt-0.5">Dark Mode Tech</p>
+          </div>
+          <div class="w-px h-8 bg-brand-border" aria-hidden="true"></div>
+          <div>
+            <p class="text-[11px] font-semibold uppercase tracking-widest text-brand-muted">Viewport</p>
+            <p class="font-heading text-sm font-semibold text-brand-text mt-0.5">1440px Desktop</p>
+          </div>
+          <div class="w-px h-8 bg-brand-border" aria-hidden="true"></div>
+          <div>
+            <p class="text-[11px] font-semibold uppercase tracking-widest text-brand-muted">Marca</p>
+            <p class="font-heading text-sm font-bold text-brand-text mt-0.5">
+              Leonardo Souza<span class="text-brand-accent">.</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="px-20 py-16 space-y-20">
+
+      <!-- ====================================================================
+           SEÇÃO 2: PALETA DE CORES
+           ==================================================================== -->
+      <section aria-labelledby="sec-cores">
+        <!-- Cabeçalho da Seção -->
+        <div class="flex items-end justify-between pb-6 mb-8 border-b border-brand-border/80">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-[0.14em] text-brand-accent">
+              01 &bull; Fundamentos
+            </span>
+            <h2 id="sec-cores" class="font-heading mt-1.5 text-[32px] font-bold tracking-tight text-brand-text">
+              Paleta de Cores
+            </h2>
+          </div>
+          <p class="text-sm text-brand-muted max-w-md text-right">
+            Sistema cromático em Dark Mode corporativo-tech focado em contraste, legibilidade e hierarquia visual clara.
+          </p>
+        </div>
+
+        <!-- Grid de Swatches (7 cores) -->
+        <div class="grid grid-cols-4 gap-6">
+
+          <!-- Cor 1: Fundo Principal -->
+          <article class="bg-brand-surface border border-brand-border rounded-xl p-4 flex flex-col">
+            <div
+              class="h-32 w-full rounded-lg border border-white/15 mb-4 flex items-end justify-end p-3"
+              style="background-color: #0B0F19;"
+            >
+              <span class="font-mono text-xs font-semibold px-2.5 py-1 rounded-md bg-black/40 text-brand-text border border-white/10">
+                #0B0F19
+              </span>
+            </div>
+            <h3 class="font-heading text-base font-bold text-brand-text">Fundo Principal</h3>
+            <p class="text-sm text-brand-muted mt-1">Background geral da página</p>
+          </article>
+
+          <!-- Cor 2: Superfície / Cards -->
+          <article class="bg-brand-surface border border-brand-border rounded-xl p-4 flex flex-col">
+            <div
+              class="h-32 w-full rounded-lg border border-white/15 mb-4 flex items-end justify-end p-3"
+              style="background-color: #111827;"
+            >
+              <span class="font-mono text-xs font-semibold px-2.5 py-1 rounded-md bg-black/40 text-brand-text border border-white/10">
+                #111827
+              </span>
+            </div>
+            <h3 class="font-heading text-base font-bold text-brand-text">Superfície / Cards</h3>
+            <p class="text-sm text-brand-muted mt-1">Fundo de cartões e seções</p>
+          </article>
+
+          <!-- Cor 3: Bordas Sutis -->
+          <article class="bg-brand-surface border border-brand-border rounded-xl p-4 flex flex-col">
+            <div
+              class="h-32 w-full rounded-lg border border-white/15 mb-4 flex items-end justify-end p-3"
+              style="background-color: #1F2937;"
+            >
+              <span class="font-mono text-xs font-semibold px-2.5 py-1 rounded-md bg-black/40 text-brand-text border border-white/10">
+                #1F2937
+              </span>
+            </div>
+            <h3 class="font-heading text-base font-bold text-brand-text">Bordas Sutis</h3>
+            <p class="text-sm text-brand-muted mt-1">Divisores e contornos</p>
+          </article>
+
+          <!-- Cor 4: Destaque (Primary) -->
+          <article class="bg-brand-surface border border-brand-border rounded-xl p-4 flex flex-col">
+            <div
+              class="h-32 w-full rounded-lg border border-white/10 mb-4 flex items-end justify-end p-3"
+              style="background-color: #3B82F6;"
+            >
+              <span class="font-mono text-xs font-semibold px-2.5 py-1 rounded-md bg-black/25 text-white border border-white/20">
+                #3B82F6
+              </span>
+            </div>
+            <h3 class="font-heading text-base font-bold text-brand-text">Destaque (Primary)</h3>
+            <p class="text-sm text-brand-muted mt-1">Botões, links e ênfases</p>
+          </article>
+
+          <!-- Cor 5: Destaque Hover -->
+          <article class="bg-brand-surface border border-brand-border rounded-xl p-4 flex flex-col">
+            <div
+              class="h-32 w-full rounded-lg border border-white/10 mb-4 flex items-end justify-end p-3"
+              style="background-color: #2563EB;"
+            >
+              <span class="font-mono text-xs font-semibold px-2.5 py-1 rounded-md bg-black/25 text-white border border-white/20">
+                #2563EB
+              </span>
+            </div>
+            <h3 class="font-heading text-base font-bold text-brand-text">Destaque Hover</h3>
+            <p class="text-sm text-brand-muted mt-1">Estado ativo e hover</p>
+          </article>
+
+          <!-- Cor 6: Texto Principal -->
+          <article class="bg-brand-surface border border-brand-border rounded-xl p-4 flex flex-col">
+            <div
+              class="h-32 w-full rounded-lg border border-brand-border mb-4 flex items-end justify-end p-3"
+              style="background-color: #F9FAFB;"
+            >
+              <span class="font-mono text-xs font-semibold px-2.5 py-1 rounded-md bg-brand-bg/90 text-brand-text">
+                #F9FAFB
+              </span>
+            </div>
+            <h3 class="font-heading text-base font-bold text-brand-text">Texto Principal</h3>
+            <p class="text-sm text-brand-muted mt-1">Títulos e alta legibilidade</p>
+          </article>
+
+          <!-- Cor 7: Texto Secundário -->
+          <article class="bg-brand-surface border border-brand-border rounded-xl p-4 flex flex-col">
+            <div
+              class="h-32 w-full rounded-lg border border-white/10 mb-4 flex items-end justify-end p-3"
+              style="background-color: #9CA3AF;"
+            >
+              <span class="font-mono text-xs font-semibold px-2.5 py-1 rounded-md bg-brand-bg/90 text-brand-text">
+                #9CA3AF
+              </span>
+            </div>
+            <h3 class="font-heading text-base font-bold text-brand-text">Texto Secundário</h3>
+            <p class="text-sm text-brand-muted mt-1">Descrições e legendas</p>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           SEÇÃO 3: TIPOGRAFIA (Duas colunas comparando as fontes)
+           ==================================================================== -->
+      <section aria-labelledby="sec-tipografia">
+        <!-- Cabeçalho da Seção -->
+        <div class="flex items-end justify-between pb-6 mb-8 border-b border-brand-border/80">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-[0.14em] text-brand-accent">
+              02 &bull; Escala Tipográfica
+            </span>
+            <h2 id="sec-tipografia" class="font-heading mt-1.5 text-[32px] font-bold tracking-tight text-brand-text">
+              Tipografia
+            </h2>
+          </div>
+          <p class="text-sm text-brand-muted max-w-md text-right">
+            Combinação geométrica moderna para títulos de autoridade e sans-serif otimizada para leitura em telas.
+          </p>
+        </div>
+
+        <!-- Grid 2 Colunas -->
+        <div class="grid grid-cols-2 gap-8">
+
+          <!-- Coluna 1: Títulos — Plus Jakarta Sans -->
+          <div class="bg-brand-surface border border-brand-border rounded-xl p-8 flex flex-col">
+            <!-- Header da Família Tipográfica -->
+            <div class="flex items-center justify-between pb-6 mb-6 border-b border-brand-border">
+              <div>
+                <span class="text-xs font-semibold uppercase tracking-widest text-brand-accent">
+                  Títulos &amp; Display
+                </span>
+                <h3 class="font-heading text-2xl font-bold text-brand-text mt-1">
+                  Plus Jakarta Sans
+                </h3>
+                <p class="text-xs text-brand-muted mt-1">
+                  Google Fonts &bull; SemiBold (600), Bold (700), ExtraBold (800)
+                </p>
+              </div>
+              <div class="font-heading text-5xl font-bold text-brand-accent/90 select-none">
+                Aa
+              </div>
+            </div>
+
+            <!-- Exemplos Reais: H1, H2, H3 -->
+            <div class="space-y-7">
+              <!-- H1 — 48px Bold -->
+              <div class="pb-6 border-b border-brand-border/70">
+                <div class="flex items-center justify-between text-xs font-mono text-brand-muted mb-2.5">
+                  <span class="px-2 py-0.5 rounded bg-brand-bg border border-brand-border text-brand-accent font-semibold">H1</span>
+                  <span>48px / Bold (700) &bull; Line-height 1.1</span>
+                </div>
+                <p class="font-heading text-[48px] font-bold leading-[1.1] tracking-tight text-brand-text">
+                  Leonardo Souza
+                </p>
+              </div>
+
+              <!-- H2 — 32px Bold -->
+              <div class="pb-6 border-b border-brand-border/70">
+                <div class="flex items-center justify-between text-xs font-mono text-brand-muted mb-2.5">
+                  <span class="px-2 py-0.5 rounded bg-brand-bg border border-brand-border text-brand-accent font-semibold">H2</span>
+                  <span>32px / Bold (700) &bull; Line-height 1.2</span>
+                </div>
+                <p class="font-heading text-[32px] font-bold leading-[1.2] tracking-tight text-brand-text">
+                  Projetos em Destaque
+                </p>
+              </div>
+
+              <!-- H3 — 20px SemiBold -->
+              <div>
+                <div class="flex items-center justify-between text-xs font-mono text-brand-muted mb-2.5">
+                  <span class="px-2 py-0.5 rounded bg-brand-bg border border-brand-border text-brand-accent font-semibold">H3</span>
+                  <span>20px / SemiBold (600) &bull; Line-height 1.35</span>
+                </div>
+                <p class="font-heading text-[20px] font-semibold leading-[1.35] text-brand-text">
+                  KLOP — Sistema de Gestão de Estoque
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Coluna 2: Corpo — Inter -->
+          <div class="bg-brand-surface border border-brand-border rounded-xl p-8 flex flex-col">
+            <!-- Header da Família Tipográfica -->
+            <div class="flex items-center justify-between pb-6 mb-6 border-b border-brand-border">
+              <div>
+                <span class="text-xs font-semibold uppercase tracking-widest text-brand-accent">
+                  Corpo &amp; Interface
+                </span>
+                <h3 class="font-sans text-2xl font-bold text-brand-text mt-1">
+                  Inter
+                </h3>
+                <p class="text-xs text-brand-muted mt-1">
+                  Google Fonts &bull; Regular (400), Medium (500), SemiBold (600)
+                </p>
+              </div>
+              <div class="font-sans text-5xl font-semibold text-brand-accent/90 select-none">
+                Aa
+              </div>
+            </div>
+
+            <!-- Exemplos Reais: Parágrafo, Legenda/Meta, Tag -->
+            <div class="space-y-7">
+              <!-- Parágrafo — 16px Regular -->
+              <div class="pb-6 border-b border-brand-border/70">
+                <div class="flex items-center justify-between text-xs font-mono text-brand-muted mb-2.5">
+                  <span class="px-2 py-0.5 rounded bg-brand-bg border border-brand-border text-brand-accent font-semibold">Parágrafo</span>
+                  <span>16px / Regular (400) &bull; Line-height 1.6</span>
+                </div>
+                <p class="font-sans text-[16px] font-normal leading-[1.6] text-brand-muted">
+                  Transformo dados em decisões estratégicas e desenvolvo soluções web eficientes utilizando Python, SQL, Business Intelligence e PHP.
+                </p>
+              </div>
+
+              <!-- Legenda / Meta — 14px Medium -->
+              <div class="pb-6 border-b border-brand-border/70">
+                <div class="flex items-center justify-between text-xs font-mono text-brand-muted mb-2.5">
+                  <span class="px-2 py-0.5 rounded bg-brand-bg border border-brand-border text-brand-accent font-semibold">Legenda / Meta</span>
+                  <span>14px / Medium (500) &bull; Line-height 1.5</span>
+                </div>
+                <p class="font-sans text-[14px] font-medium leading-[1.5] text-brand-text">
+                  Técnico em Desenvolvimento de Sistemas — IFSP Câmpus Guarulhos &bull; São Paulo - SP
+                </p>
+              </div>
+
+              <!-- Tag — 12px SemiBold -->
+              <div>
+                <div class="flex items-center justify-between text-xs font-mono text-brand-muted mb-2.5">
+                  <span class="px-2 py-0.5 rounded bg-brand-bg border border-brand-border text-brand-accent font-semibold">Tag / Label</span>
+                  <span>12px / SemiBold (600) &bull; Tracking +0.08em</span>
+                </div>
+                <div class="flex items-center gap-3 pt-1">
+                  <span class="font-sans text-[12px] font-semibold uppercase tracking-wider text-brand-accent">
+                    ANÁLISE DE DADOS &amp; BI
+                  </span>
+                  <span class="text-brand-border">&bull;</span>
+                  <span class="font-sans text-[12px] font-semibold uppercase tracking-wider text-brand-muted">
+                    STACK TÉCNICA
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           SEÇÃO 4: COMPONENTES DE INTERFACE (UI)
+           ==================================================================== -->
+      <section aria-labelledby="sec-componentes">
+        <!-- Cabeçalho da Seção -->
+        <div class="flex items-end justify-between pb-6 mb-8 border-b border-brand-border/80">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-[0.14em] text-brand-accent">
+              03 &bull; Biblioteca de UI
+            </span>
+            <h2 id="sec-componentes" class="font-heading mt-1.5 text-[32px] font-bold tracking-tight text-brand-text">
+              Componentes de Interface
+            </h2>
+          </div>
+          <p class="text-sm text-brand-muted max-w-md text-right">
+            Elementos reutilizáveis com cantos arredondados consistentes (rounded-lg para botões e rounded-xl para cards).
+          </p>
+        </div>
+
+        <div class="grid grid-cols-12 gap-8 items-start">
+
+          <!-- Coluna Esquerda (7 cols): Botões + Badges/Tags -->
+          <div class="col-span-7 space-y-8">
+
+            <!-- Sub-bloco: Botões -->
+            <div class="bg-brand-surface border border-brand-border rounded-xl p-7">
+              <div class="flex items-center justify-between mb-6">
+                <h3 class="font-heading text-lg font-bold text-brand-text">Botões</h3>
+                <span class="font-mono text-xs text-brand-muted">radius: 8px (rounded-lg)</span>
+              </div>
+
+              <div class="grid grid-cols-3 gap-5">
+                <!-- Botão Primário -->
+                <div class="bg-brand-bg border border-brand-border rounded-lg p-5 flex flex-col items-start justify-between gap-4">
+                  <div>
+                    <p class="text-xs font-semibold uppercase tracking-wider text-brand-muted">Primário</p>
+                    <p class="font-mono text-[11px] text-brand-muted mt-0.5">#3B82F6 &rarr; #2563EB</p>
+                  </div>
+                  <button
+                    type="button"
+                    class="inline-flex items-center justify-center gap-2 px-5 py-2.5 text-sm font-semibold text-white bg-brand-accent hover:bg-brand-accentHover rounded-lg transition-colors"
+                  >
+                    <span>Ver Projetos</span>
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M5 12h14" />
+                      <path d="m12 5 7 7-7 7" />
+                    </svg>
+                  </button>
+                </div>
+
+                <!-- Botão Secundário -->
+                <div class="bg-brand-bg border border-brand-border rounded-lg p-5 flex flex-col items-start justify-between gap-4">
+                  <div>
+                    <p class="text-xs font-semibold uppercase tracking-wider text-brand-muted">Secundário</p>
+                    <p class="font-mono text-[11px] text-brand-muted mt-0.5">border #1F2937</p>
+                  </div>
+                  <button
+                    type="button"
+                    class="inline-flex items-center justify-center gap-2 px-5 py-2.5 text-sm font-semibold text-brand-text bg-brand-surface hover:bg-brand-border/70 border border-brand-border rounded-lg transition-colors"
+                  >
+                    <span>Entrar em Contato</span>
+                  </button>
+                </div>
+
+                <!-- Botão Link -->
+                <div class="bg-brand-bg border border-brand-border rounded-lg p-5 flex flex-col items-start justify-between gap-4">
+                  <div>
+                    <p class="text-xs font-semibold uppercase tracking-wider text-brand-muted">Botão Link</p>
+                    <p class="font-mono text-[11px] text-brand-muted mt-0.5">text #3B82F6</p>
+                  </div>
+                  <a
+                    href="#sec-componentes"
+                    class="inline-flex items-center gap-1.5 py-2 text-sm font-semibold text-brand-accent hover:text-brand-accentHover transition-colors"
+                  >
+                    <span>Ver detalhes</span>
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M7 17 17 7" />
+                      <path d="M7 7h10v10" />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Sub-bloco: Badges / Tags de Habilidades -->
+            <div class="bg-brand-surface border border-brand-border rounded-xl p-7">
+              <div class="flex items-center justify-between mb-6">
+                <h3 class="font-heading text-lg font-bold text-brand-text">Badges &amp; Tags de Habilidades</h3>
+                <span class="font-mono text-xs text-brand-muted">12px Medium / SemiBold</span>
+              </div>
+
+              <div class="space-y-5">
+                <!-- Variante Neutra (Stack Técnica) -->
+                <div>
+                  <p class="text-xs font-medium uppercase tracking-wider text-brand-muted mb-3">
+                    Variante Neutra — Categorias de Stack
+                  </p>
+                  <div class="flex flex-wrap gap-2.5">
+                    <span class="px-3.5 py-1.5 text-xs font-medium text-brand-text bg-brand-bg border border-brand-border rounded-lg">
+                      Python
+                    </span>
+                    <span class="px-3.5 py-1.5 text-xs font-medium text-brand-text bg-brand-bg border border-brand-border rounded-lg">
+                      SQL
+                    </span>
+                    <span class="px-3.5 py-1.5 text-xs font-medium text-brand-text bg-brand-bg border border-brand-border rounded-lg">
+                      PHP
+                    </span>
+                    <span class="px-3.5 py-1.5 text-xs font-medium text-brand-text bg-brand-bg border border-brand-border rounded-lg">
+                      Business Intelligence
+                    </span>
+                    <span class="px-3.5 py-1.5 text-xs font-medium text-brand-text bg-brand-bg border border-brand-border rounded-lg">
+                      Pandas
+                    </span>
+                    <span class="px-3.5 py-1.5 text-xs font-medium text-brand-text bg-brand-bg border border-brand-border rounded-lg">
+                      MySQL
+                    </span>
+                  </div>
+                </div>
+
+                <!-- Variante Destaque (Projetos) -->
+                <div class="pt-4 border-t border-brand-border">
+                  <p class="text-xs font-medium uppercase tracking-wider text-brand-muted mb-3">
+                    Variante Destaque — Tecnologias nos Cards de Projeto
+                  </p>
+                  <div class="flex flex-wrap gap-2.5">
+                    <span class="px-3 py-1 text-xs font-semibold text-brand-accent bg-brand-accent/10 border border-brand-accent/25 rounded-md">
+                      Python
+                    </span>
+                    <span class="px-3 py-1 text-xs font-semibold text-brand-accent bg-brand-accent/10 border border-brand-accent/25 rounded-md">
+                      SQL
+                    </span>
+                    <span class="px-3 py-1 text-xs font-semibold text-brand-accent bg-brand-accent/10 border border-brand-accent/25 rounded-md">
+                      PHP
+                    </span>
+                    <span class="px-3 py-1 text-xs font-semibold text-brand-accent bg-brand-accent/10 border border-brand-accent/25 rounded-md">
+                      Business Intelligence
+                    </span>
+                  </div>
+                </div>
+
+                <!-- Badge de Status (Hero) -->
+                <div class="pt-4 border-t border-brand-border">
+                  <p class="text-xs font-medium uppercase tracking-wider text-brand-muted mb-3">
+                    Badge de Status — Disponibilidade
+                  </p>
+                  <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-brand-bg border border-brand-border text-xs font-medium text-brand-muted">
+                    <span class="w-2 h-2 rounded-full bg-brand-accent" aria-hidden="true"></span>
+                    <span>Disponível para oportunidades em Dados &amp; Tech</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Coluna Direita (5 cols): Exemplo de Card Padrão -->
+          <div class="col-span-5">
+            <div class="mb-3 flex items-center justify-between">
+              <h3 class="font-heading text-lg font-bold text-brand-text">Card Padrão</h3>
+              <span class="font-mono text-xs text-brand-muted">bg #111827 &bull; border #1F2937 &bull; rounded-xl</span>
+            </div>
+
+            <!-- Card Padrão (Exemplo Real) -->
+            <article class="bg-brand-surface border border-brand-border rounded-xl overflow-hidden">
+              <!-- Topo visual estilizado -->
+              <div class="h-40 bg-gradient-to-br from-[#131C2E] via-[#0F172A] to-[#0B0F19] border-b border-brand-border flex items-center justify-center">
+                <div class="flex flex-col items-center gap-2">
+                  <div class="w-12 h-12 rounded-xl bg-brand-accent/15 border border-brand-accent/30 flex items-center justify-center text-brand-accent">
+                    <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="m7.5 4.27 9 5.15" />
+                      <path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+                      <path d="m3.3 7 8.7 5 8.7-5" />
+                      <path d="M12 22V12" />
+                    </svg>
+                  </div>
+                  <span class="text-[11px] font-semibold uppercase tracking-widest text-brand-muted">
+                    Sistema Web &bull; Gestão
+                  </span>
+                </div>
+              </div>
+
+              <!-- Corpo do Card -->
+              <div class="p-6">
+                <h4 class="font-heading text-[20px] font-semibold text-brand-text leading-snug">
+                  KLOP — Sistema de Gestão de Estoque
+                </h4>
+                <p class="mt-2.5 text-sm text-brand-muted leading-relaxed">
+                  Aplicação web em PHP e MySQL com dashboard de semáforo de estoque, controle transacional de entradas/saídas e autenticação por perfil.
+                </p>
+
+                <!-- Tags -->
+                <div class="mt-5 flex flex-wrap gap-2">
+                  <span class="px-2.5 py-1 text-xs font-semibold text-brand-accent bg-brand-accent/10 border border-brand-accent/25 rounded-md">PHP</span>
+                  <span class="px-2.5 py-1 text-xs font-semibold text-brand-accent bg-brand-accent/10 border border-brand-accent/25 rounded-md">MySQL</span>
+                  <span class="px-2.5 py-1 text-xs font-semibold text-brand-accent bg-brand-accent/10 border border-brand-accent/25 rounded-md">SQL</span>
+                </div>
+
+                <!-- Rodapé do Card -->
+                <div class="mt-6 pt-5 border-t border-brand-border flex items-center gap-3">
+                  <button
+                    type="button"
+                    class="flex-1 px-4 py-2 text-sm font-semibold text-white bg-brand-accent hover:bg-brand-accentHover rounded-lg transition-colors"
+                  >
+                    Ver Código
+                  </button>
+                  <button
+                    type="button"
+                    class="flex-1 px-4 py-2 text-sm font-semibold text-brand-text bg-brand-bg hover:bg-brand-border/70 border border-brand-border rounded-lg transition-colors"
+                  >
+                    Detalhes
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Especificação Rápida do Card -->
+            <div class="mt-4 bg-brand-surface/60 border border-brand-border rounded-lg px-4 py-3 flex items-center justify-between text-xs font-mono text-brand-muted">
+              <span>Padding: 24px (p-6)</span>
+              <span>Border: 1px solid #1F2937</span>
+              <span>Radius: 12px</span>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ======================================================================
+         RODAPÉ DA PRANCHA DE APRESENTAÇÃO
+         ====================================================================== -->
+    <footer class="px-20 py-8 border-t border-brand-border flex items-center justify-between text-xs text-brand-muted">
+      <p class="font-medium">
+        Identidade Visual &amp; Design System &mdash; Portfólio Pessoal de Leonardo Souza
+      </p>
+      <p class="font-mono">
+        IFSP Câmpus Guarulhos &bull; Projeto Integrador II (1ª Entrega)
+      </p>
+    </footer>
+
+  </div>
+
+</body>
+</html>
